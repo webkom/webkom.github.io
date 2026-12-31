@@ -6,6 +6,6 @@ services:
     platform: linux/amd64
     volumes:
       - .:/srv/jekyll:Z
-    command: bash -c ' gem install webrick && jekyll serve --watch --force-polling'
+    command: bash -c ' gem install webrick && jekyll serve --host 0.0.0.0 --watch --force-polling'
     ports:
       - 4000:4000
